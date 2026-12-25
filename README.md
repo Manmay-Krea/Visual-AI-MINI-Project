@@ -1,8 +1,11 @@
 # 🛰️ Visual Intelligence Studio — EuroSAT Satellite Explorer
 
 **Course:** Visual AI (Data Science Elective)  
+
 **Student Name:** C Manmay Reddy | **ID:** SIASUG23-0075  
+
 **Project:** EuroSAT Satellite Explorer (Scaled to 27,000 items) 
+
 **3-Minute Video Showcase:** https://youtu.be/vTQeVyN7ocE 
 
 ---
