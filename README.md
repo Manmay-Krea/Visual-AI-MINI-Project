@@ -14,7 +14,6 @@
 **Visual Intelligence Studio** is an interactive visual exploration suite built to investigate structural, spectral, and semantic patterns across **27,000 Sentinel-2 satellite image patches** (EuroSAT). Rather than treating remote sensing imagery solely as a classification benchmark, this tool enables users to dynamically arrange image grids, compare classical color representations against deep vision-language embeddings, inspect vegetation/RGB metadata, and uncover cross-class visual ambiguities.
 
 ### Visual Preview
-<img width="764" height="764" alt="grid_2d" src="https://github.com/user-attachments/assets/1c754f57-e8d0-4e98-a153-197c38e0c88c" />
 
 ![2D UMAP Cluster Grid](outputs/grid_2d.png)
 *Figure 1: Stratified 100-item sample arranged via 2D UMAP Linear Assignment, grouping water/forest patches separately from urban/agricultural structures.*
