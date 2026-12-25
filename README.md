@@ -1,10 +1,9 @@
 # 🛰️ Visual Intelligence Studio — EuroSAT Satellite Explorer
 
 **Course:** Visual AI (Data Science Elective)  
-**Student Name:** [Your Full Name] | **ID:** [Your Student ID]  
-**Project Option:** Option A — Standard Image Dataset (Scaled to 27,000 items)  
-**3-Minute Video Showcase:** [Insert YouTube Link Here]  
-**Visual Data Exploration Report:** [./Visual_Data_Exploration_Report.pdf](./Visual_Data_Exploration_Report.pdf)
+**Student Name:** C Manmay Reddy | **ID:** SIASUG23-0075  
+**Project:** EuroSAT Satellite Explorer (Scaled to 27,000 items) 
+**3-Minute Video Showcase:** https://youtu.be/vTQeVyN7ocE 
 
 ---
 
@@ -12,6 +11,8 @@
 **Visual Intelligence Studio** is an interactive visual exploration suite built to investigate structural, spectral, and semantic patterns across **27,000 Sentinel-2 satellite image patches** (EuroSAT). Rather than treating remote sensing imagery solely as a classification benchmark, this tool enables users to dynamically arrange image grids, compare classical color representations against deep vision-language embeddings, inspect vegetation/RGB metadata, and uncover cross-class visual ambiguities.
 
 ### Visual Preview
+<img width="764" height="764" alt="grid_2d" src="https://github.com/user-attachments/assets/1c754f57-e8d0-4e98-a153-197c38e0c88c" />
+
 ![2D UMAP Cluster Grid](outputs/grid_2d.png)
 *Figure 1: Stratified 100-item sample arranged via 2D UMAP Linear Assignment, grouping water/forest patches separately from urban/agricultural structures.*
 
@@ -92,6 +93,6 @@ Open the local URL printed in the terminal (typically `http://localhost:8501`).
 * **Collaboration:** Individual project completed independently.
 * **AI Tool Disclosure:**
 
-| Tool | How It Was Used | What Was Checked or Modified |
-| :--- | :--- | :--- |
-| Gemini | Assisted in structuring the modular dual-UI architecture (`visual_analysis.py`, Gradio, and Streamlit), writing the spiral/UMAP grid mapping logic, and drafting documentation templates. | Executed all scripts end-to-end on the 27,000-image EuroSAT dataset, verified embedding shapes and cosine similarity outputs manually, and validated all reported visual observations against actual grid screenshots. |
+| Tool | How It Was Used | 
+| :--- | :--- | 
+| Gemini |Assisted in providing information, clearing doubts, verifying code and fixing errors, aiding with issues faced when attempting to host over url, helping with the README and report format. 
